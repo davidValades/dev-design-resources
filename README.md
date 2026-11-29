@@ -260,20 +260,30 @@ Herramientas que aceleran el desarrollo con inteligencia artificial.
 
 | Recurso | Descripción | Enlace |
 |:---|:---|:---|
+| **Anthropic AI Fluency** | Curso gratuito en español de Anthropic para trabajar con IA de forma efectiva y responsable | [academy.claude.com](https://academy.claude.com/es/courses/ai-fluency-framework-foundations) |
 | **autoresearch** | Agente que investiga por su cuenta: edita el código de entrenamiento, entrena 5 minutos y conserva lo que mejora (Karpathy) | [github.com/karpathy/autoresearch](https://github.com/karpathy/autoresearch) |
 | **Bolt.new** | Genera apps fullstack completas desde prompts | [bolt.new](https://bolt.new) |
 | **Claude Code** | Agente de coding de Anthropic para tareas complejas | [claude.ai/code](https://claude.ai/code) |
 | **CodeRabbit** | Revisor de Pull Requests con IA que detecta bugs, vulnerabilidades y propone mejoras | [coderabbit.ai](https://coderabbit.ai) |
+| **CS50 AI (Harvard)** | Introducción a la IA con Python: búsqueda, conocimiento, aprendizaje y redes neuronales | [cs50.harvard.edu](https://cs50.harvard.edu/ai/) |
 | **Cursor** | Editor de código con IA integrada basado en VS Code | [cursor.com](https://cursor.com) |
+| **Fast.ai** | Practical Deep Learning for Coders: deep learning práctico en código desde la primera lección | [course.fast.ai](https://course.fast.ai/) |
 | **GitHub Copilot** | Autocompletado de código con IA | [github.com/features/copilot](https://github.com/features/copilot) |
+| **Google Machine Learning Crash Course** | Curso intensivo de ML de Google en español, con ejercicios interactivos | [developers.google.com](https://developers.google.com/machine-learning/crash-course/?hl=es) |
+| **Hugging Face LLM Course** | Curso gratuito en español para entender y usar modelos de lenguaje con Transformers | [huggingface.co](https://huggingface.co/learn/llm-course/es/chapter1/1) |
+| **Kaggle: Intro to Machine Learning** | Curso introductorio de ML con ejercicios prácticos en notebooks | [kaggle.com](https://www.kaggle.com/learn/intro-to-machine-learning) |
 | **llm.c** | Entrenamiento de GPT en C y CUDA puros, sin PyTorch debajo (Karpathy) | [github.com/karpathy/llm.c](https://github.com/karpathy/llm.c) |
 | **micrograd** | Cómo aprenden de verdad las redes neuronales: backpropagation en unas 100 líneas de Python (Karpathy) | [github.com/karpathy/micrograd](https://github.com/karpathy/micrograd) |
+| **Microsoft: IA Generativa para Principiantes** | Curso en español de IA generativa con lecciones y código de ejemplo | [github.com/microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners/blob/main/translations/es/README.md) |
 | **minbpe** | Cómo el texto se convierte en tokens: el tokenizador con el que empieza todo LLM, en código limpio (Karpathy) | [github.com/karpathy/minbpe](https://github.com/karpathy/minbpe) |
+| **MIT Introduction to Deep Learning** | Curso introductorio de deep learning del MIT con labs en Python | [introtodeeplearning.com](https://introtodeeplearning.com/) |
 | **nanochat** | Modelo de chat completo de extremo a extremo por unos 48 $ (Karpathy) | [github.com/karpathy/nanochat](https://github.com/karpathy/nanochat) |
 | **nanoGPT** | El repositorio más simple para entrenar y ajustar tu propio GPT (Karpathy) | [github.com/karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) |
 | **nn-zero-to-hero** | Curso en vídeo con los cuadernos de sus charlas: de una neurona a GPT (Karpathy) | [github.com/karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) |
+| **OpenAI: Fundamentos de la IA** | Curso gratuito en español de OpenAI sobre los fundamentos de la inteligencia artificial | [openai.com](https://openai.com/es-ES/academy/ai-fundamentals/) |
 | **Perplexity** | Motor de búsqueda con IA para investigación técnica | [perplexity.ai](https://perplexity.ai) |
 | **SkillEvaluator** | Evalúa la calidad, la seguridad y el impacto real de las skills y plugins de agentes, con y sin la skill (NVIDIA) | [github.com/NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) |
+| **Stanford CS229** | Curso clásico de Machine Learning de Stanford con notas y lecturas completas | [see.stanford.edu](https://see.stanford.edu/Course/CS229) |
 | **v0.dev** | Generador de componentes UI con IA de Vercel | [v0.dev](https://v0.dev) |
 
 ---
@@ -315,4 +325,3 @@ Herramientas de IA aplicadas al desarrollo de videojuegos.
 ---
 
 > **Nota:** Esta lista está viva y en constante actualización a medida que descubro nuevas herramientas.
-
