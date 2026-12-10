@@ -82,6 +82,7 @@ Herramientas para construir interfaces consistentes sin reinventar la rueda.
 |:---|:---|:---|
 | **Blossom Carousel** | Librería de carruseles basada en scroll nativo, con drag, scroll-snap y scroll-driven animations | [blossom-carousel.com](https://www.blossom-carousel.com) |
 | **Component Gallery** | Colección de sistemas de diseño open source | [component.gallery](https://component.gallery) |
+| **Liquid Glass UI** | Componentes React con efecto "cristal líquido" dibujados en WebGL2 (botones, sliders, menús y más): se copian como archivos al proyecto, sin paquete npm | [liquidglass.onemorethink.dev](https://liquidglass.onemorethink.dev/docs) |
 | **Radix UI** | Primitives accesibles sin estilos de opinión | [radix-ui.com](https://radix-ui.com) |
 | **React Bits** | Componentes animados y fondos para React, copiables o instalables como código fuente en JavaScript o TypeScript, con CSS o Tailwind | [reactbits.dev](https://reactbits.dev/) |
 | **shadcn/ui** | Componentes accesibles y customizables para React | [ui.shadcn.com](https://ui.shadcn.com) |
