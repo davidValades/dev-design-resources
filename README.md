@@ -80,8 +80,12 @@ Herramientas para construir interfaces consistentes sin reinventar la rueda.
 
 | Recurso | Descripción | Enlace |
 |:---|:---|:---|
+| **affectUI** | Componentes, pantallas y bloques React para interfaces de productos de IA | [affectui.com](https://affectui.com/) |
+| **Bencho** | Componentes interactivos y animados para React, preparados para agentes de IA | [bencho.dev](https://bencho.dev/) |
 | **Blossom Carousel** | Librería de carruseles basada en scroll nativo, con drag, scroll-snap y scroll-driven animations | [blossom-carousel.com](https://www.blossom-carousel.com) |
+| **BoardUI** | Sistema de diseño en React para paneles e interfaces de agentes de IA | [boardui.com](https://boardui.com/) |
 | **Component Gallery** | Colección de sistemas de diseño open source | [component.gallery](https://component.gallery) |
+| **HorizonX** | Biblioteca de kits de interfaz, texturas, shaders y mockups | [horizonx.so](https://horizonx.so/) |
 | **Liquid Glass UI** | Componentes React con efecto "cristal líquido" dibujados en WebGL2 (botones, sliders, menús y más): se copian como archivos al proyecto, sin paquete npm | [liquidglass.onemorethink.dev](https://liquidglass.onemorethink.dev/docs) |
 | **Radix UI** | Primitives accesibles sin estilos de opinión | [radix-ui.com](https://radix-ui.com) |
 | **React Bits** | Componentes animados y fondos para React, copiables o instalables como código fuente en JavaScript o TypeScript, con CSS o Tailwind | [reactbits.dev](https://reactbits.dev/) |
@@ -149,7 +153,10 @@ Referencias visuales, tendencias y herramientas para prototipar interfaces.
 | **Curated Design** | Galería de diseños web curados por calidad | [curated.design](https://curated.design) |
 | **Dribbble** | Comunidad de diseño y portafolios | [dribbble.com](https://dribbble.com) |
 | **Figma** | Diseño colaborativo en tiempo real | [figma.com](https://figma.com) |
+| **Footer Design** | Galería de pies de página web, filtrable por tipo y estilo | [footer.design](https://footer.design/) |
 | **Framer** | Diseño web interactivo y publicación directa | [framer.com](https://framer.com) |
+| **Inspora** | Galería de referencias visuales para diseño web, marca y otros trabajos creativos | [inspora.design](https://inspora.design/) |
+| **Landbook** | Galería de sitios web reales para inspiración de diseño | [land-book.com](https://land-book.com/) |
 | **Landing Love** | Inspiración específica para landing pages | [landing.love](https://landing.love) |
 | **Mobbin** | Patrones de diseño de apps móviles reales | [mobbin.com](https://mobbin.com) |
 | **Navbar Gallery** | Diferentes estilos de navegación web | [navbar.gallery](https://navbar.gallery) |
@@ -214,6 +221,7 @@ Generadores de paletas, iconos, fuentes y recursos gráficos.
 
 | Recurso | Descripción | Enlace |
 |:---|:---|:---|
+| **60fps** | Galería de animaciones y microinteracciones de apps móviles | [60fps.design](https://60fps.design/) |
 | **AnimBits** | Componentes de animación para React, con toggle de tema día/noche de transición circular o deslizante ajustable en velocidad y desenfoque | [animbits.dev](https://www.animbits.dev/) |
 | **Anime.js** | Motor de animación en JavaScript | [github.com/juliangarnier/anime](https://github.com/juliangarnier/anime) |
 | **Babylon.js** | Motor de renderizado y juegos 3D en JavaScript | [github.com/BabylonJS/Babylon.js](https://github.com/BabylonJS/Babylon.js) |
