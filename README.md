@@ -86,7 +86,6 @@ Herramientas para construir interfaces consistentes sin reinventar la rueda.
 | **BoardUI** | Sistema de diseño en React para paneles e interfaces de agentes de IA | [boardui.com](https://boardui.com/) |
 | **Component Gallery** | Colección de sistemas de diseño open source | [component.gallery](https://component.gallery) |
 | **HorizonX** | Biblioteca de kits de interfaz, texturas, shaders y mockups | [horizonx.so](https://horizonx.so/) |
-| **Liquid Glass UI** | Componentes React con efecto "cristal líquido" dibujados en WebGL2 (botones, sliders, menús y más): se copian como archivos al proyecto, sin paquete npm | [liquidglass.onemorethink.dev](https://liquidglass.onemorethink.dev/docs) |
 | **Radix UI** | Primitives accesibles sin estilos de opinión | [radix-ui.com](https://radix-ui.com) |
 | **React Bits** | Componentes animados y fondos para React, copiables o instalables como código fuente en JavaScript o TypeScript, con CSS o Tailwind | [reactbits.dev](https://reactbits.dev/) |
 | **shadcn/ui** | Componentes accesibles y customizables para React | [ui.shadcn.com](https://ui.shadcn.com) |
@@ -229,6 +228,7 @@ Generadores de paletas, iconos, fuentes y recursos gráficos.
 | **gifenc** | Codificador de GIF rápido en JavaScript | [github.com/mattdesl/gifenc](https://github.com/mattdesl/gifenc) |
 | **Godot Engine** | Motor de videojuegos 2D y 3D multiplataforma | [github.com/godotengine/godot](https://github.com/godotengine/godot) |
 | **Konva** | Framework de canvas HTML5 para gráficos interactivos, editores y pizarras, con eventos, transformaciones y exportación | [github.com/konvajs/konva](https://github.com/konvajs/konva) |
+| **Liquid Glass Effect Generator** | Generador de efecto liquid glass sobre fotos en el navegador: lente con refracción WebGL, exportación a PNG/MP4 y componente HTML reutilizable | [amirmushich.com/lab/liquid-glass](https://amirmushich.com/lab/liquid-glass/) |
 | **Lottie Web** | Renderiza animaciones de After Effects en web, Android, iOS y React Native | [github.com/airbnb/lottie-web](https://github.com/airbnb/lottie-web) |
 | **LottieFiles** | Animaciones JSON ligeras para web y móvil | [lottiefiles.com](https://lottiefiles.com) |
 | **LottieFiles Icon Animations** | Colección de iconos animados gratuitos en formatos Lottie, dotLottie, GIF, SVG animado y MP4 | [lottiefiles.com/free-animations/icon](https://lottiefiles.com/free-animations/icon) |
